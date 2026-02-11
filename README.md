@@ -1,0 +1,1 @@
+Here in this portfolie is clearly mention my details like  eduction my background and all about myself i clearly mention all the details about me .Here  for styling purpose i use css and and i use some basic desiging codes
